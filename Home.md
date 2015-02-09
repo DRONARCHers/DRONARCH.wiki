@@ -8,7 +8,7 @@ DRONARCH is a structure from motion application developed for this purpose and t
 This is a project for the for the research group _Archäologie der Römischen Provinzen_ of the _Institut für Archäologische Wissenschaften_ at the University of Bern as part of my bachelor's studies.
 
 ### Where is it now
-
+(09.01.15) Still in progress. A first release and a documentation on how to use Dronarch will follow soon.
 * [(27.01.15) A first version of the report is done](https://github.com/DRONARCHers/DRONARCH/wiki/Results-v1.0)
 
 Some more intermediate results:
